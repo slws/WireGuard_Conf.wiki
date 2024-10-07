@@ -1,0 +1,1 @@
+You have successfully fetched and configured your NordVPN WireGuard settings on Windows. Enjoy secure browsing!
