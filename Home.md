@@ -45,6 +45,7 @@ Save the value you find for later use.
 **Step 7: Fetch Recommended Server**
 
 Enter the following command in Command Prompt:
+
 `curl -s "https://api.nordvpn.com/v1/servers/recommendations?&filters[servers_technologies][identifier]=wireguard_udp&limit=1"`
 
 Copy the output and paste it into Notepad.
@@ -61,14 +62,23 @@ Open a new Notepad window.
 Use the following template to create your configuration file, replacing placeholders with the values you saved:
 
 `[Interface]`
+
 `PrivateKey = <PRIVATE_KEY> # from step 6`
+
 `Address = 10.5.0.2/32 # this IP is always the same`
+
 `DNS = 1.1.1.1 # your favorite DNS server`
-``
+
+
+
 `[Peer]`
+
 `PublicKey = <PUBLIC_KEY> # from step 8`
+
 `AllowedIPs = 0.0.0.0/0, ::/0 # route everything`
+
 `Endpoint = <ENDPOINT>:51820 # station or IP from step 9, the port is always the same`
+
 
 Save the file with a .conf extension (e.g., nordvpn.conf).
 
