@@ -1,4 +1,3 @@
-# Guide to Fetch NordVPN WireGuard Config Manually on Windows
 _This guide provides step-by-step instructions to manually obtain and configure NordVPN WireGuard settings on a Windows machine._
 
 **Prerequisites**
@@ -46,6 +45,7 @@ In Notepad, search for public_key and save this value.
 Then search for station and save this value as well.
 
 **Step 9: Create the Configuration File**
+
 Open a new Notepad window.
 
 Use the following template to create your configuration file, replacing placeholders with the values you saved:
@@ -54,11 +54,12 @@ Use the following template to create your configuration file, replacing placehol
 `PrivateKey = <PRIVATE_KEY> # from step 6`
 `Address = 10.5.0.2/32 # this IP is always the same`
 `DNS = 1.1.1.1 # your favorite DNS server`
-
+``
 `[Peer]`
 `PublicKey = <PUBLIC_KEY> # from step 8`
 `AllowedIPs = 0.0.0.0/0, ::/0 # route everything`
 `Endpoint = <ENDPOINT>:51820 # station or IP from step 9, the port is always the same`
+
 Save the file with a .conf extension (e.g., nordvpn.conf).
 
 **Step 10: Connect to NordVPN**
