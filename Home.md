@@ -34,6 +34,7 @@ In the Command Prompt, enter the following command:
 Enter the following command, replacing <ACCESS_TOKEN> with your actual access token:
 
 `curl -s -u token:<ACCESS_TOKEN> https://api.nordvpn.com/v1/users/services/credentials`
+
 Copy the output and paste it into Notepad.
 
 **Step 6: Locate the Private Key**
@@ -45,6 +46,7 @@ Save the value you find for later use.
 
 Enter the following command in Command Prompt:
 `curl -s "https://api.nordvpn.com/v1/servers/recommendations?&filters[servers_technologies][identifier]=wireguard_udp&limit=1"`
+
 Copy the output and paste it into Notepad.
 
 **Step 8: Extract Required Values**
